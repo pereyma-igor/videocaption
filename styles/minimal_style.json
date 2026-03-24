@@ -1,0 +1,21 @@
+{
+  "name": "Minimal Bottom Captions",
+  "font_family": "Arial",
+  "font_size": 38,
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#FFFFFF",
+  "outline_color": "#101010",
+  "shadow_color": "#000000",
+  "background_color": "#000000",
+  "outline": 2,
+  "shadow": 1,
+  "bold": false,
+  "italic": false,
+  "margin_v": 60,
+  "alignment": 2,
+  "animation": "fade",
+  "max_words": 6,
+  "min_words": 4,
+  "custom_x": null,
+  "custom_y": null
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Word-by-word Animated Subtitles",
+  "font_family": "Arial",
+  "font_size": 52,
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#FF9F1C",
+  "outline_color": "#000000",
+  "shadow_color": "#000000",
+  "background_color": "#000000",
+  "outline": 4,
+  "shadow": 2,
+  "bold": true,
+  "italic": false,
+  "margin_v": 120,
+  "alignment": 2,
+  "animation": "word_by_word",
+  "max_words": 4,
+  "min_words": 2,
+  "custom_x": null,
+  "custom_y": null
+}

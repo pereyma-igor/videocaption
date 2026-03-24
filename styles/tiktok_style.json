@@ -1,0 +1,21 @@
+{
+  "name": "TikTok Style",
+  "font_family": "Arial",
+  "font_size": 58,
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#FFD400",
+  "outline_color": "#000000",
+  "shadow_color": "#000000",
+  "background_color": "#000000",
+  "outline": 4,
+  "shadow": 2,
+  "bold": true,
+  "italic": false,
+  "margin_v": 90,
+  "alignment": 2,
+  "animation": "pop",
+  "max_words": 5,
+  "min_words": 3,
+  "custom_x": null,
+  "custom_y": null
+}

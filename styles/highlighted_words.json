@@ -1,0 +1,21 @@
+{
+  "name": "Highlighted Words Style",
+  "font_family": "Arial",
+  "font_size": 54,
+  "primary_color": "#FFFFFF",
+  "secondary_color": "#00F5D4",
+  "outline_color": "#000000",
+  "shadow_color": "#000000",
+  "background_color": "#000000",
+  "outline": 4,
+  "shadow": 2,
+  "bold": true,
+  "italic": false,
+  "margin_v": 110,
+  "alignment": 2,
+  "animation": "highlight",
+  "max_words": 4,
+  "min_words": 3,
+  "custom_x": null,
+  "custom_y": null
+}
